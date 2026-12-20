@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Core",
+    "url": "https://docs.nativescript.org/",
+    "reason": "Use the core runtime for direct native API access."
+  },
+  {
+    "name": "NativeScript Vue",
+    "url": "https://nativescript-vue.org/",
+    "reason": "Use Vue templates when migrating an existing Vue model."
+  },
+  {
+    "name": "Angular integration",
+    "url": "https://github.com/NativeScript/angular",
+    "reason": "Keep Angular dependency injection and navigation conventions."
+  },
+  {
+    "name": "Plugins",
+    "url": "https://github.com/NativeScript/plugins",
+    "reason": "Check platform support before implementing a custom bridge."
+  }
+]
